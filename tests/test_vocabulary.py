@@ -73,3 +73,16 @@ class Exceptions(unittest.TestCase):
         d = self._repo({"core/x.json": "NON_VERIFICATO"},
                        {"exceptions": [{"token": "NON_VERIFICATO", "path": "core/x.json", "reason": "contratto dati"}]})
         self.assertEqual(cv.main(["x", d, "--strict"]), 0)
+
+
+class SpaceVariants(unittest.TestCase):
+    def test_space_and_da_verificare_detected(self):
+        with tempfile.TemporaryDirectory() as d:
+            (pathlib.Path(d) / "a.md").write_text("NON VERIFICATA, NON VERIFICATO e DA_VERIFICARE; ok VERIFICATO", encoding="utf-8")
+            hits = cv.scan(d, VOC["legacy"])
+        self.assertEqual(set(hits), {"NON VERIFICATA", "NON VERIFICATO", "DA_VERIFICARE"})
+
+    def test_space_variant_not_split_into_verificata(self):
+        with tempfile.TemporaryDirectory() as d:
+            (pathlib.Path(d) / "a.md").write_text("NON VERIFICATA", encoding="utf-8")
+            self.assertEqual(set(cv.scan(d, VOC["legacy"])), {"NON VERIFICATA"})

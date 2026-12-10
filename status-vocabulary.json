@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "stato": "BOZZA proposta, non approvata",
   "status": {
     "VERIFICATO": "Confermato su fonte primaria o evidenza datata consultata",
@@ -51,6 +51,18 @@
     "DICHIARATA": {
       "to": "DICHIARATO",
       "kind": "automatica"
+    },
+    "NON VERIFICATA": {
+      "to": "DA_CONFERMARE",
+      "kind": "revisione_semantica"
+    },
+    "NON VERIFICATO": {
+      "to": "DA_CONFERMARE",
+      "kind": "revisione_semantica"
+    },
+    "DA_VERIFICARE": {
+      "to": "DA_CONFERMARE",
+      "kind": "revisione_semantica"
     }
   },
   "note": "Stati di dominio (ad esempio PRECHECK_PARZIALE, BLOCCO_ACCERTATO) restano ammessi se la skill li documenta e li mappa su un esito canonico. Eccezioni dichiarate per repo: file .status-vocabulary-ignore.json (vedi README)."
