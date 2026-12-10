@@ -1,0 +1,31 @@
+{
+  "version": "0.1.0",
+  "stato": "BOZZA proposta, non approvata",
+  "status": {
+    "VERIFICATO": "Confermato su fonte primaria o evidenza datata consultata",
+    "DICHIARATO": "Fornito dal richiedente o dal committente, non ancora riscontrato",
+    "DA_CONFERMARE": "Dato o fonte non ancora controllato: serve una verifica prima dell'uso",
+    "NON_VERIFICABILE": "Verifica tentata ma impossibile (fonte inaccessibile o assente): non equivale a 'nessuna modifica'",
+    "CONFLITTO_FONTI": "Due o più fonti in contrasto non risolto",
+    "IPOTESI": "Assunzione di lavoro dichiarata come tale",
+    "PROPOSTA": "Suggerimento dell'agente, non ancora approvato",
+    "DECISIONE_APPROVATA": "Scelta approvata esplicitamente dal titolare",
+    "MANCANTE": "Dato richiesto e assente",
+    "NON_APPLICABILE": "Non pertinente al caso, con motivazione"
+  },
+  "outcome": {
+    "COMPLETO": "Output documentato senza lacune rilevanti",
+    "PARZIALE": "Output con lacune dichiarate",
+    "BLOCCATO_DA_DATI": "Non proseguibile per dati mancanti o insufficienti",
+    "BLOCCATO_DA_FONTI": "Non proseguibile per fonti assenti, inaccessibili o in conflitto decisivo"
+  },
+  "legacy": {
+    "DICHIARATA_DAL_RICHIEDENTE": {"to": "DICHIARATO", "kind": "automatica"},
+    "NON_VERIFICATA": {"to": "DA_CONFERMARE", "kind": "revisione_semantica"},
+    "NON_VERIFICATO": {"to": "DA_CONFERMARE", "kind": "revisione_semantica"},
+    "BLOCCATA_DA_FONTI": {"to": "BLOCCATO_DA_FONTI", "kind": "automatica"},
+    "LACUNA_EVIDENZA": {"to": "MANCANTE", "kind": "revisione_semantica"},
+    "DATI_INSUFFICIENTI": {"to": "BLOCCATO_DA_DATI | PARZIALE", "kind": "revisione_semantica"}
+  },
+  "note": "Stati di dominio (ad esempio PRECHECK_PARZIALE, BLOCCO_ACCERTATO) restano ammessi se la skill li documenta e li mappa su un esito canonico."
+}
