@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "stato": "BOZZA proposta, non approvata",
   "status": {
     "VERIFICATO": "Confermato su fonte primaria o evidenza datata consultata",
@@ -20,12 +20,38 @@
     "BLOCCATO_DA_FONTI": "Non proseguibile per fonti assenti, inaccessibili o in conflitto decisivo"
   },
   "legacy": {
-    "DICHIARATA_DAL_RICHIEDENTE": {"to": "DICHIARATO", "kind": "automatica"},
-    "NON_VERIFICATA": {"to": "DA_CONFERMARE", "kind": "revisione_semantica"},
-    "NON_VERIFICATO": {"to": "DA_CONFERMARE", "kind": "revisione_semantica"},
-    "BLOCCATA_DA_FONTI": {"to": "BLOCCATO_DA_FONTI", "kind": "automatica"},
-    "LACUNA_EVIDENZA": {"to": "MANCANTE", "kind": "revisione_semantica"},
-    "DATI_INSUFFICIENTI": {"to": "BLOCCATO_DA_DATI | PARZIALE", "kind": "revisione_semantica"}
+    "DICHIARATA_DAL_RICHIEDENTE": {
+      "to": "DICHIARATO",
+      "kind": "automatica"
+    },
+    "NON_VERIFICATA": {
+      "to": "DA_CONFERMARE",
+      "kind": "revisione_semantica"
+    },
+    "NON_VERIFICATO": {
+      "to": "DA_CONFERMARE",
+      "kind": "revisione_semantica"
+    },
+    "BLOCCATA_DA_FONTI": {
+      "to": "BLOCCATO_DA_FONTI",
+      "kind": "automatica"
+    },
+    "LACUNA_EVIDENZA": {
+      "to": "MANCANTE",
+      "kind": "revisione_semantica"
+    },
+    "DATI_INSUFFICIENTI": {
+      "to": "BLOCCATO_DA_DATI | PARZIALE",
+      "kind": "revisione_semantica"
+    },
+    "VERIFICATA": {
+      "to": "VERIFICATO",
+      "kind": "automatica"
+    },
+    "DICHIARATA": {
+      "to": "DICHIARATO",
+      "kind": "automatica"
+    }
   },
-  "note": "Stati di dominio (ad esempio PRECHECK_PARZIALE, BLOCCO_ACCERTATO) restano ammessi se la skill li documenta e li mappa su un esito canonico."
+  "note": "Stati di dominio (ad esempio PRECHECK_PARZIALE, BLOCCO_ACCERTATO) restano ammessi se la skill li documenta e li mappa su un esito canonico. Eccezioni dichiarate per repo: file .status-vocabulary-ignore.json (vedi README)."
 }

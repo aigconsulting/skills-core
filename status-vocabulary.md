@@ -1,4 +1,4 @@
-# Vocabolario comune di stati ed esiti (bozza 0.1.0)
+# Vocabolario comune di stati ed esiti (bozza 0.2.0)
 
 **Stato del documento: bozza proposta, non approvata.** Ricavata dall'uso reale nei repo di skill AIGConsulting: il nucleo coincide già con quello di eu-funding-skills. Fonte machine-readable: [status-vocabulary.json](status-vocabulary.json).
 
