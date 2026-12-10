@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "stato": "BOZZA proposta, non approvata",
   "status": {
     "VERIFICATO": "Confermato su fonte primaria o evidenza datata consultata",
@@ -25,11 +25,11 @@
       "kind": "automatica"
     },
     "NON_VERIFICATA": {
-      "to": "DA_CONFERMARE",
+      "to": "NON_VERIFICABILE | DA_CONFERMARE",
       "kind": "revisione_semantica"
     },
     "NON_VERIFICATO": {
-      "to": "DA_CONFERMARE",
+      "to": "NON_VERIFICABILE | DA_CONFERMARE",
       "kind": "revisione_semantica"
     },
     "BLOCCATA_DA_FONTI": {
@@ -53,11 +53,11 @@
       "kind": "automatica"
     },
     "NON VERIFICATA": {
-      "to": "DA_CONFERMARE",
+      "to": "NON_VERIFICABILE | DA_CONFERMARE",
       "kind": "revisione_semantica"
     },
     "NON VERIFICATO": {
-      "to": "DA_CONFERMARE",
+      "to": "NON_VERIFICABILE | DA_CONFERMARE",
       "kind": "revisione_semantica"
     },
     "DA_VERIFICARE": {
