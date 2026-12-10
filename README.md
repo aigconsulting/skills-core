@@ -4,6 +4,7 @@ Elementi condivisi tra i repo di skill AIGConsulting.
 
 ## Contenuto
 - [status-vocabulary.md](status-vocabulary.md) · [status-vocabulary.json](status-vocabulary.json): vocabolario comune di **stati** (10) ed **esiti** (4), con la mappa di migrazione delle sigle esistenti. **Bozza 0.2.0, non approvata.**
+- [overlap-matrix.md](overlap-matrix.md): matrice delle sovrapposizioni tra i 15 repo di skill, con la skill di riferimento proposta per ogni caso. **Bozza, non approvata.**
 - `scripts/check_status_vocabulary.py`: report delle sigle obsolete in un repo. Non modifica file; con `--strict` esce con errore se ne trova.
 
 ## Uso
