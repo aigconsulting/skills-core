@@ -1,4 +1,4 @@
-# Vocabolario comune di stati ed esiti (bozza 0.2.0)
+# Vocabolario comune di stati ed esiti (bozza 0.3.0)
 
 **Stato del documento: bozza proposta, non approvata.** Ricavata dall'uso reale nei repo di skill AIGConsulting: il nucleo coincide già con quello di eu-funding-skills. Fonte machine-readable: [status-vocabulary.json](status-vocabulary.json).
 
@@ -35,6 +35,8 @@ Gli esiti di dominio (ad esempio PRECHECK_PARZIALE) restano ammessi se la skill 
 | DICHIARATA_DAL_RICHIEDENTE | DICHIARATO | automatica |
 | BLOCCATA_DA_FONTI | BLOCCATO_DA_FONTI | automatica |
 | NON_VERIFICATO / NON_VERIFICATA | DA_CONFERMARE | **revisione semantica**: in alcuni testi significa "non ancora controllato", in altri "non verificabile" |
+| NON VERIFICATA / NON VERIFICATO (con spazio) | DA_CONFERMARE | revisione semantica (stessa questione di NON_VERIFICATO) |
+| DA_VERIFICARE | DA_CONFERMARE | **revisione semantica**: in alcuni validatori (tracker, pre-check) è un valore imposto dal codice, da migrare insieme al validatore |
 | LACUNA_EVIDENZA | MANCANTE | revisione semantica |
 | DATI_INSUFFICIENTI | BLOCCATO_DA_DATI o PARZIALE | revisione semantica |
 
